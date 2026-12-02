@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en-GB" data-theme="editorial" data-astro-cid-z4jru4n3><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light"><script>
+      (() => {
+        const KEY = 'dn-theme';
+        let t;
+        try {
+          t = localStorage.getItem(KEY);
+        } catch {
+          /* Safari private mode throws on access */
+        }
+        if (t !== 'linear' && t !== 'editorial') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'linear' : 'editorial';
+        }
+        document.documentElement.dataset.theme = t;
+      })();
+    </script><style>@font-face{font-family:Inter-af3ef3e5d685fc1a;src:url("/prototypes/design-notes/_astro/fonts/2640269fc0017342.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 900;font-style:normal;}@font-face{font-family:Inter-af3ef3e5d685fc1a;src:url("/prototypes/design-notes/_astro/fonts/35475886762aa2d5.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:100 900;font-style:normal;}@font-face{font-family:"Inter-af3ef3e5d685fc1a fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}@font-face{font-family:"Inter-af3ef3e5d685fc1a fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}:root{--font-inter:Inter-af3ef3e5d685fc1a,"Inter-af3ef3e5d685fc1a fallback: Arial",system-ui,-apple-system,"Segoe UI",sans-serif;}</style><link rel="preload" href="/prototypes/design-notes/_astro/fonts/2640269fc0017342.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/prototypes/design-notes/_astro/fonts/35475886762aa2d5.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7";src:url("/prototypes/design-notes/_astro/fonts/a822c35c903db398.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:200 900;font-style:normal;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7";src:url("/prototypes/design-notes/_astro/fonts/c19d7d6b0e46db20.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:200 900;font-style:italic;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7";src:url("/prototypes/design-notes/_astro/fonts/7a424e1bf5c046b3.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:200 900;font-style:normal;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7";src:url("/prototypes/design-notes/_astro/fonts/e0d9850b8153e910.woff2") format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;font-weight:200 900;font-style:italic;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:200 900;font-style:normal;size-adjust:110.7692%;ascent-override:93.5278%;descent-override:30.2431%;line-gap-override:0%;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:200 900;font-style:italic;size-adjust:110.7692%;ascent-override:93.5278%;descent-override:30.2431%;line-gap-override:0%;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:200 900;font-style:normal;size-adjust:110.7692%;ascent-override:93.5278%;descent-override:30.2431%;line-gap-override:0%;}@font-face{font-family:"Source Serif 4-8938fcacb04b5ea7 fallback: Times New Roman";src:local("Times New Roman");font-display:swap;font-weight:200 900;font-style:italic;size-adjust:110.7692%;ascent-override:93.5278%;descent-override:30.2431%;line-gap-override:0%;}:root{--font-source-serif:"Source Serif 4-8938fcacb04b5ea7","Source Serif 4-8938fcacb04b5ea7 fallback: Times New Roman",Charter,Georgia,"Times New Roman",serif;}</style><link rel="preload" href="/prototypes/design-notes/_astro/fonts/a822c35c903db398.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/prototypes/design-notes/_astro/fonts/c19d7d6b0e46db20.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/prototypes/design-notes/_astro/fonts/7a424e1bf5c046b3.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/prototypes/design-notes/_astro/fonts/e0d9850b8153e910.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"JetBrains Mono-a17a5f73346cf68d";src:url("/prototypes/design-notes/_astro/fonts/eb8cefc0a57905aa.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 800;font-style:normal;}@font-face{font-family:"JetBrains Mono-a17a5f73346cf68d fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:100 800;font-style:normal;size-adjust:99.9837%;ascent-override:102.0166%;descent-override:30.0049%;}:root{--font-jetbrains:"JetBrains Mono-a17a5f73346cf68d","JetBrains Mono-a17a5f73346cf68d fallback: Courier New",ui-monospace,SFMono-Regular,monospace;}</style><title>Design Lab: one home for every coded prototype · Design Notes</title><meta name="description" content="AI made prototypes quick to build, but there was nowhere for them to live. They got lost in emails and chats, and old versions circulated with new ones. We built our own home for them, one real problem at a time, with no database and no paid tooling."><meta property="og:title" content="Design Lab: one home for every coded prototype · Design Notes"><meta property="og:description" content="AI made prototypes quick to build, but there was nowhere for them to live. They got lost in emails and chats, and old versions circulated with new ones. We built our own home for them, one real problem at a time, with no database and no paid tooling."><meta property="og:type" content="website"><meta name="robots" content="noindex"><link rel="icon" href="/prototypes/design-notes/favicon.svg" type="image/svg+xml"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/prototypes/design-notes/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CYDbzu1r.js"></script><link rel="stylesheet" href="/prototypes/design-notes/_astro/_id_.Di4VbEJ-.css"><link rel="stylesheet" href="/prototypes/design-notes/_astro/BaseLayout.nn9XMZTH.css"></head><body data-astro-cid-z4jru4n3><a class="skip" href="#main" data-astro-cid-pbhazpx6>Skip to content</a><header class="header" data-astro-cid-nen7h5rs><div class="inner page" data-astro-cid-nen7h5rs><a class="wordmark" href="/prototypes/design-notes/index.html" data-astro-cid-nen7h5rs><span class="mark" aria-hidden="true" data-astro-cid-nen7h5rs></span><span class="name" data-astro-cid-nen7h5rs>Design Notes</span></a><nav aria-label="Primary" data-astro-cid-nen7h5rs><ul class="nav" data-astro-cid-nen7h5rs><li data-astro-cid-nen7h5rs><a href="/prototypes/design-notes/index.html" data-astro-cid-nen7h5rs>Work</a></li><li data-astro-cid-nen7h5rs><a href="/prototypes/design-notes/about.html" data-astro-cid-nen7h5rs>About</a></li></ul></nav><div class="switch" role="radiogroup" aria-label="Theme" data-astro-cid-ijxc6blt><span class="indicator" aria-hidden="true" data-astro-cid-ijxc6blt></span><button type="button" role="radio" class="opt" data-theme-option="linear" aria-checked="false" tabindex="-1" data-astro-cid-ijxc6blt>Dark</button><button type="button" role="radio" class="opt" data-theme-option="editorial" aria-checked="false" tabindex="-1" data-astro-cid-ijxc6blt>Editorial</button></div><script type="module">var e=[`linear`,`editorial`],t=t=>e.includes(t);function n(e,t=!1){document.documentElement.dataset.theme=e;try{localStorage.setItem(`dn-theme`,e)}catch{}r(t)}function r(e=!1){let t=document.documentElement.dataset.theme;document.querySelectorAll(`.switch`).forEach(n=>{let r=[...n.querySelectorAll(`[data-theme-option]`)],i=n.querySelector(`.indicator`);r.forEach(n=>{let r=n.dataset.themeOption===t;n.setAttribute(`aria-checked`,String(r)),n.tabIndex=r?0:-1,r&&i&&(i.style.setProperty(`--ind-w`,`${n.offsetWidth}px`),i.style.setProperty(`--ind-x`,`${n.offsetLeft-3}px`)),r&&e&&n.focus()}),n.setAttribute(`data-ready`,``)})}function i(){document.querySelectorAll(`.switch`).forEach(e=>{if(e.dataset.bound)return;e.dataset.bound=`true`;let r=[...e.querySelectorAll(`[data-theme-option]`)];e.addEventListener(`click`,e=>{let r=e.target.closest(`[data-theme-option]`)?.dataset.themeOption;t(r)&&n(r)}),e.addEventListener(`keydown`,e=>{if(![`ArrowRight`,`ArrowDown`,`ArrowLeft`,`ArrowUp`].includes(e.key))return;e.preventDefault();let i=r.findIndex(e=>e.getAttribute(`aria-checked`)===`true`),a=e.key===`ArrowRight`||e.key===`ArrowDown`?1:-1,o=r[(i+a+r.length)%r.length]?.dataset.themeOption;t(o)&&n(o,!0)})}),r()}i(),document.addEventListener(`astro:page-load`,i),window.addEventListener(`resize`,()=>r()),document.fonts?.ready.then(()=>r());</script></div></header><main id="main" class="main flush" data-astro-cid-z4jru4n3><article data-astro-cid-iu2tt25f><header class="head" data-astro-cid-iu2tt25f><figure class="hero" data-astro-cid-iu2tt25f><img src="/prototypes/design-notes/_astro/cover.B2XBiCwa_Z29rPzX.webp" srcset="/prototypes/design-notes/_astro/cover.B2XBiCwa_V0Iyf.webp 720w, /prototypes/design-notes/_astro/cover.B2XBiCwa_L8lYl.webp 1080w, /prototypes/design-notes/_astro/cover.B2XBiCwa_Z9FEhl.webp 1440w, /prototypes/design-notes/_astro/cover.B2XBiCwa_Z1JkhEp.webp 1920w" alt="The Design Lab library: tabs for Prototypes, Assets, Folders and Archived, a search bar, creator and tag filters, and a grid of prototype cards." sizes="(max-width: 1000px) 100vw, 1440px" loading="eager" data-astro-cid-iu2tt25f="true" decoding="async" width="2560" height="1120"><div class="scrim" aria-hidden="true" data-astro-cid-iu2tt25f></div></figure><div class="titling page" data-astro-cid-iu2tt25f><p class="eyebrow" data-astro-cid-iu2tt25f>Design team tooling</p><h1 class="display" data-astro-cid-iu2tt25f>Design Lab: one home for every coded prototype</h1><p class="deck" data-astro-cid-iu2tt25f>The design team&#39;s own platform for hosting, sharing and testing coded prototypes, built in-house with Claude Code.</p><div class="byline" data-astro-cid-kz7xf6wb><div class="avatars" aria-hidden="true" data-astro-cid-kz7xf6wb><img src="/prototypes/design-notes/_astro/craig-wetherall.CiP0wM8H_ZIXOf6.svg" alt data-astro-cid-kz7xf6wb="true" loading="lazy" decoding="async" width="52" height="52" class="av"><img src="/prototypes/design-notes/_astro/chuka-ezeoke.BB6ILrkb_ZIXOf6.svg" alt data-astro-cid-kz7xf6wb="true" loading="lazy" decoding="async" width="52" height="52" class="av"><img src="/prototypes/design-notes/_astro/adrian.D7FEB6KO_ZIXOf6.svg" alt data-astro-cid-kz7xf6wb="true" loading="lazy" decoding="async" width="52" height="52" class="av"></div><p class="names" data-astro-cid-kz7xf6wb><a href="/prototypes/design-notes/team/craig-wetherall.html" data-astro-cid-kz7xf6wb>Craig Wetherall</a><span class="sep" data-astro-cid-kz7xf6wb>, </span><a href="/prototypes/design-notes/team/chuka-ezeoke.html" data-astro-cid-kz7xf6wb>Chukwuka Ezeoke</a><span class="sep" data-astro-cid-kz7xf6wb> and </span><a href="/prototypes/design-notes/team/adrian.html" data-astro-cid-kz7xf6wb>Adrian Paylor</a><span class="roles" data-astro-cid-kz7xf6wb> · Project lead, Build, AI-assisted development and Direction</span></p></div></div></header><div class="body page" data-astro-cid-iu2tt25f><div class="cs-layout" data-astro-cid-iu2tt25f><div class="meta" data-astro-cid-iu2tt25f><dl class="rail" data-astro-cid-wttqxb4s><div class="row" data-astro-cid-wttqxb4s><dt data-astro-cid-wttqxb4s>Product area</dt><dd data-astro-cid-wttqxb4s>Design team tooling</dd></div><div class="row" data-astro-cid-wttqxb4s><dt data-astro-cid-wttqxb4s>Status</dt><dd data-astro-cid-wttqxb4s>Shipped</dd></div><div class="row" data-astro-cid-wttqxb4s><dt data-astro-cid-wttqxb4s>Timeframe</dt><dd data-astro-cid-wttqxb4s><time datetime="2026-04" data-astro-cid-wttqxb4s>April 2026 — ongoing</time></dd></div><div class="row" data-astro-cid-wttqxb4s><dt data-astro-cid-wttqxb4s>Disciplines</dt><dd data-astro-cid-wttqxb4s>Product design, Prototyping</dd></div></dl></div><div class="prose" data-astro-cid-iu2tt25f><p>Design Lab is the Ligentia design team’s own platform for hosting, sharing and
+testing coded prototypes, built in-house with Claude Code. We identified the
+problem, scoped it, built it and keep evolving it ourselves, without adding a
+database or paid tooling.</p>
+<p>It began as a proof of concept to stop prototypes getting lost in emails and
+chats. It is now an integral part of how we work with stakeholders, engineers
+and test participants across the business.</p>
+<p>The project was led by Craig Wetherall, with Chukwuka Ezeoke building it
+through AI-assisted development and Adrian Paylor contributing to its
+direction. Each new feature was a direct response to a real problem we hit
+while using it.</p>
+<h2 id="the-starting-problem">The starting problem</h2>
+<p>AI tools had made coded prototypes quick to produce, and people across
+Ligentia, not just designers, were creating them. That speed created a new
+problem: there was nowhere for the prototypes to live.</p>
+<ul>
+<li><strong>Prototypes were scattered.</strong> They were shared as files across emails and
+chats, and got lost.</li>
+<li><strong>Versions got mixed up.</strong> Updated prototypes circulated alongside old ones,
+so people were not sure what they were looking at.</li>
+<li><strong>Testing was expensive.</strong> Testing tools are expensive, and as a small
+design team, it was a challenge consistently justifying the cost, as well as
+finding cheaper alternatives that could give us what we wanted.</li>
+<li><strong>Conversations relied on static frames.</strong> Stakeholder reviews and
+engineering handoff leaned on Figma frames and verbal explanation of how
+things should behave.</li>
+</ul>
+<p><strong>Business impact.</strong> Time lost finding and explaining work, feedback given on
+the wrong version, and slower shared understanding between design, product,
+engineering and stakeholders.</p>
+<p><strong>Our response.</strong> Rather than just deal with the issues day to day, we used
+Claude to build our own tool: a single place to host every prototype, reachable
+by anyone through a shared link.</p>
+<h2 id="how-design-lab-evolved-problem-by-problem">How Design Lab evolved, problem by problem</h2>
+<p>We shipped a deliberately minimal first version, then let real use tell us what
+to build next. Each change below started as a problem we or our colleagues ran
+into.</p>
+<h3 id="1-we-needed-proof-it-could-work">1. We needed proof it could work</h3>
+<p><strong>Problem.</strong> We had an idea but no evidence it was viable, cheap or simple
+enough to run ourselves.</p>
+<p><strong>Business impact.</strong> A low-cost proof of concept validated the approach before
+we committed more time. It showed we could improve internal processes and
+alignment ourselves, without new tooling spend, making further work easy to
+justify.</p>
+<p><strong>What we built.</strong> Craig and Chukwuka ran a kickoff session, transcribed it and
+turned it into a written brief to build from. This formed the backbone of the
+first prompt. The first version was a card grid of prototypes and a simple
+upload form: creator, title and HTML file. Chukwuka connected GitHub to Vercel
+so uploaded prototypes deploy and render automatically, avoiding a separate
+paid database and keeping complexity down.</p>
+
+<h3 id="2-prototypes-were-hard-to-share-as-the-real-experience">2. Prototypes were hard to share as the real experience</h3>
+<p><strong>Problem.</strong> The proof of concept showed prototypes embedded in a details page,
+not as people would really use them.</p>
+<p><strong>Business impact.</strong> Stakeholders and engineers could not interact with a
+design properly or reach it from a link.</p>
+<p><strong>What we built.</strong> Prototypes open full-page in a new tab, each with its own
+shareable link. This became our V1, and we used it for some time.</p>
+
+<h3 id="3-the-library-was-growing-and-becoming-hard-to-navigate">3. The library was growing and becoming hard to navigate</h3>
+<p><strong>Problem.</strong> More prototypes, more contributors, and early signs that we would
+store more than prototypes.</p>
+<p><strong>Business impact.</strong> Without structure, a central library becomes the same
+mess it was built to replace.</p>
+<p><strong>What we built.</strong> Descriptions, optional tags and filters by creator and type,
+putting categorisation in place early to support long-term growth.</p>
+
+<h3 id="4-only-designers-could-upload">4. Only designers could upload</h3>
+<p><strong>Problem.</strong> Colleagues outside design were producing prototypes too, and one
+stakeholder was creating them faster than we could upload on his behalf.</p>
+<p><strong>Business impact.</strong> Design became a bottleneck, and prototypes from the wider
+team fell outside the central library.</p>
+<p><strong>What we built.</strong> First, manually added creators. When that proved
+inefficient, automatic creator recognition: the system identifies returning
+contributors and adds new ones as they upload.</p>
+<h3 id="5-updates-broke-links-and-cluttered-the-library">5. Updates broke links and cluttered the library</h3>
+<p><strong>Problem.</strong> Iterating on a prototype after feedback meant uploading a new one.</p>
+<p><strong>Business impact.</strong> Links already shared went out of date, and near-duplicate
+prototypes made the library hard to track.</p>
+<p><strong>What we built.</strong> Edit and replace, which updates a prototype while keeping
+its link. We also added archiving, so prototypes can be retired without being
+permanently deleted.</p>
+<h3 id="6-designers-could-not-easily-pick-up-each-others-coded-work">6. Designers could not easily pick up each other’s coded work</h3>
+<p><strong>Problem.</strong> With Figma, a teammate can open or duplicate a file. With coded
+prototypes, getting someone else’s work meant they had to hunt for HTML files
+on their machine, and share it.</p>
+<p><strong>Business impact.</strong> Slower collaboration and duplicated effort within the
+team.</p>
+<p><strong>What we built.</strong> Download, so anyone on the team can take a prototype, rework
+it and upload it again.</p>
+<h3 id="7-prototypes-were-not-the-only-assets-we-needed-to-share">7. Prototypes were not the only assets we needed to share</h3>
+<p><strong>Problem.</strong> We also wanted to share design system assets such as buttons and
+tabs.</p>
+<p><strong>Business impact.</strong> A second storage location would split the source of
+truth.</p>
+<p><strong>What we built.</strong> Support for uploading assets alongside prototypes.</p>
+<h3 id="8-filters-alone-did-not-match-how-we-organise-work">8. Filters alone did not match how we organise work</h3>
+<p><strong>Problem.</strong> As volume grew, filters were not enough. Our Figma work is
+organised in folders by product area, such as the delivery and supplier
+modules.</p>
+<p><strong>Business impact.</strong> People expect to find work the way they already organise
+it.</p>
+<p><strong>What we built.</strong> Folders, a familiar mental model that complements filtering
+and mirrors how we structure Ligentix work in Figma.</p>
+
+<h3 id="9-prototypes-were-becoming-multi-page">9. Prototypes were becoming multi-page</h3>
+<p><strong>Problem.</strong> Our prototypes were starting to span several pages, and Design Lab
+only accepted single HTML files.</p>
+<p><strong>Business impact.</strong> Richer flows could not be shared or tested in one place.
+We spotted this early and solved it before it blocked anyone.</p>
+<p><strong>What we built.</strong> Zip upload for multi-page projects, which the backend
+extracts and treats as one prototype, with an index page as its entry point.
+The first test failed. Chukwuka traced it to the missing entry page, fixed it
+and shipped. The fix was making sure the entry point is named <code>index.html</code>.</p>
+<h3 id="10-some-prototypes-contained-sensitive-information">10. Some prototypes contained sensitive information</h3>
+<p><strong>Problem.</strong> The chance of someone stumbling across a prototype URL was very
+low, but we were not comfortable with it being possible.</p>
+<p><strong>Business impact.</strong> A risk to commercially sensitive work, and to trust in the
+tool.</p>
+<p><strong>What we built.</strong> We weighed several options, including blocking search
+indexing, password-protecting the whole site or single prototypes, a separate
+public library, a paid hosting feature and migrating to another host. We chose
+a lean route:</p>
+<ul>
+<li>a private code repository</li>
+<li>a sign-in layer in front of the library, built with Claude, with separate
+access for the design team and for colleagues outside it</li>
+<li>time-limited external access that expires automatically</li>
+<li>automatic session time-outs</li>
+<li>private prototypes excluded from search engine indexing</li>
+</ul>
+<p>We accepted some trade-offs to keep it simple and agile, such as signing in
+more often ourselves.</p>
+
+<h3 id="11-security-became-a-barrier-to-usability-testing">11. Security became a barrier to usability testing</h3>
+<p><strong>Problem.</strong> While preparing a usability test, a designer found the testing
+tool hit the sign-in screen.</p>
+<p><strong>Business impact.</strong> Security was essential, but the sign-in layer became a
+barrier to testing with customers. Coded prototypes had already proved
+effective, so without customer testing we were not getting their full value. We
+needed both: strong security and the ability to test.</p>
+<p><strong>What we built.</strong> Instead of running two separate platforms, one Design Lab
+with a private view and a public view at different addresses. A switch on each
+prototype sets it public or private, cards show which is which, a filter
+separates them, and a reminder warns that public prototypes are reachable
+online. For testing, we use generic, non-sensitive data.</p>
+
+<h2 id="how-we-worked">How we worked</h2>
+<p>Design Lab was designed, built and maintained by the design team using AI as a
+build partner, and shaped by how people actually used it.</p>
+<ul>
+<li><strong>AI-assisted from brief to build.</strong> Our kickoff discussion was transcribed
+and turned into a written brief. Chukwuka then built the product with Claude
+Code, using Claude to work through backend problems such as rendering
+multi-page prototypes and adding a sign-in layer.</li>
+<li><strong>Problem-led, not version-led.</strong> After the proof of concept we stopped
+planning formal releases. When we hit a new problem, we solved it.</li>
+<li><strong>Lean by design.</strong> We repeatedly chose the simplest workable option over
+adding databases, third-party services or migrations. We also weighed our own
+time as a cost, not just subscription fees.</li>
+<li><strong>Honest about trade-offs.</strong> Where simplicity required compromise, such as
+periodic re-authentication or more frequent sign-ins, we made the choice
+consciously and noted it.</li>
+</ul>
+<blockquote class="pq" data-astro-cid-7bblxzw3><p class="quote" data-astro-cid-7bblxzw3><p>It does not matter whether it is a V1.1 or a V2.6: just go build it.</p></p><cite data-astro-cid-7bblxzw3>Craig Wetherall, in our retrospective</cite></blockquote>
+<h2 id="who-benefits">Who benefits</h2>
+<p>We built Design Lab to solve design team problems, but most of its value lands
+elsewhere in the business.</p>
+<div class="spec" data-astro-cid-oagma235><p class="label" data-astro-cid-oagma235>What changed, and for whom</p><dl data-astro-cid-oagma235><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>Stakeholders</dt><dd data-astro-cid-oagma235>Review clickable prototypes from a link instead of static frames, so feedback is faster and more specific.</dd></div><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>Engineering</dt><dd data-astro-cid-oagma235>See how a design is meant to behave, reducing time spent explaining intent verbally at handoff.</dd></div><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>Colleagues who prototype</dt><dd data-astro-cid-oagma235>Upload their own work directly, without waiting on the design team.</dd></div><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>Users in research</dt><dd data-astro-cid-oagma235>Take part in usability tests on hosted prototypes.</dd></div><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>The wider company</dt><dd data-astro-cid-oagma235>Browse what product and design are working on, giving visibility of how we work.</dd></div><div class="row" data-astro-cid-oagma235><dt data-astro-cid-oagma235>Design team</dt><dd data-astro-cid-oagma235>One source of truth, consistent links, easy reuse of each other&#39;s coded work.</dd></div></dl></div>
+<h2 id="whats-next">What’s next</h2>
+<p>Design Lab will keep growing the same way: in response to real needs, keeping
+it lean and avoiding heavy engineering lifts. Ideas we are exploring:</p>
+<ul>
+<li><strong>Version history.</strong> A record of replaced prototypes, so we can see or
+restore what something looked like before.</li>
+<li><strong>Quick-upload link.</strong> A single intake page where anyone can upload a
+prototype and get its link back, without entering Design Lab.</li>
+<li><strong>Comments on prototypes.</strong> Letting reviewers leave feedback on a specific
+part of a prototype. Not yet investigated; we will check it fits our lean
+approach.</li>
+<li><strong>A visual refresh.</strong> Design Lab started as a functional, vibe-coded tool. As
+it matures, we want to give it the design team’s own identity and make it
+more engaging to use.</li>
+</ul>
+</div></div><section class="credits" aria-labelledby="credits-h" data-astro-cid-khmwjn73><h2 id="credits-h" class="eyebrow" data-astro-cid-khmwjn73>Who made it</h2><ul class="list" data-astro-cid-khmwjn73><li class="person" data-astro-cid-khmwjn73><img src="/prototypes/design-notes/_astro/craig-wetherall.CiP0wM8H_Zgyip1.svg" alt data-astro-cid-khmwjn73="true" loading="lazy" decoding="async" width="104" height="104" class="av"><div data-astro-cid-khmwjn73><p class="name" data-astro-cid-khmwjn73><a href="/prototypes/design-notes/team/craig-wetherall.html" data-astro-cid-khmwjn73>Craig Wetherall</a></p><p class="role" data-astro-cid-khmwjn73>Project lead<span class="lead" data-astro-cid-khmwjn73> · Lead</span></p><p class="bio" data-astro-cid-khmwjn73>Runs the design function and does the least glamorous half of the job — sequencing, saying no, and making sure the thing we shipped is the thing we argued for. Has opinions about tables that he will share unprompted.</p></div></li><li class="person" data-astro-cid-khmwjn73><img src="/prototypes/design-notes/_astro/chuka-ezeoke.BB6ILrkb_Zgyip1.svg" alt data-astro-cid-khmwjn73="true" loading="lazy" decoding="async" width="104" height="104" class="av"><div data-astro-cid-khmwjn73><p class="name" data-astro-cid-khmwjn73><a href="/prototypes/design-notes/team/chuka-ezeoke.html" data-astro-cid-khmwjn73>Chukwuka Ezeoke</a></p><p class="role" data-astro-cid-khmwjn73>Build, AI-assisted development</p><p class="bio" data-astro-cid-khmwjn73>Works across the operational surfaces — shipment panels, navigation, the screens people have open for eight hours a day. Builds most of what he designs, which shortens the argument considerably.</p></div></li><li class="person" data-astro-cid-khmwjn73><img src="/prototypes/design-notes/_astro/adrian.D7FEB6KO_Zgyip1.svg" alt data-astro-cid-khmwjn73="true" loading="lazy" decoding="async" width="104" height="104" class="av"><div data-astro-cid-khmwjn73><p class="name" data-astro-cid-khmwjn73><a href="/prototypes/design-notes/team/adrian.html" data-astro-cid-khmwjn73>Adrian Paylor</a></p><p class="role" data-astro-cid-khmwjn73>Direction</p><p class="bio" data-astro-cid-khmwjn73>Led language as its own workstream on the settings project — rewriting every rule in plain English, setting a voice rather than checking copy line by line, and validating tone with the people who had to read it.</p></div></li></ul></section><nav class="pn" aria-label="More case studies" data-astro-cid-gmt5szzu><a class="side prev" href="/prototypes/design-notes/work/settings-module.html" data-astro-cid-gmt5szzu><span class="eyebrow" data-astro-cid-gmt5szzu>← Previous</span><span class="t display" data-astro-cid-gmt5szzu>One place for settings, usable by anyone who needs them</span></a><a class="side next" href="/prototypes/design-notes/work/settings-module.html" data-astro-cid-gmt5szzu><span class="eyebrow" data-astro-cid-gmt5szzu>Next →</span><span class="t display" data-astro-cid-gmt5szzu>One place for settings, usable by anyone who needs them</span></a></nav></div></article><dialog class="lightbox" aria-label="Image, full size" data-astro-cid-utnzf2kr><div class="stage" data-astro-cid-utnzf2kr><div class="frame" data-astro-cid-utnzf2kr><img alt="" data-astro-cid-utnzf2kr></div></div><button class="close" type="button" aria-label="Close" data-astro-cid-utnzf2kr>×</button><p class="hint" data-astro-cid-utnzf2kr></p></dialog><script type="module">function e(){let e=document.querySelector(`dialog.lightbox`);if(!e||e.dataset.bound)return;e.dataset.bound=``;let n=e.querySelector(`.stage`),r=n.querySelector(`.frame`),i=n.querySelector(`img`),a=null,o=e.querySelector(`.hint`),s=()=>(a?a[2]*i.naturalWidth/c:i.naturalWidth)/(window.devicePixelRatio||1),c=1,l=()=>a?r:i,u=()=>{delete e.dataset.actual;let t=s()>l().clientWidth*1.15;t?e.dataset.zoomable=``:delete e.dataset.zoomable,o.textContent=t?`Click the image to see it at full size · Esc to close`:`Esc to close`},d=(t,n,r)=>{if(i.src=t,i.alt=n,a=r?.crop??null,r){let[t,n,i,a]=r.crop;c=r.width,e.dataset.crop=``,e.style.setProperty(`--crop-x`,String(t)),e.style.setProperty(`--crop-y`,String(n)),e.style.setProperty(`--crop-w`,String(i)),e.style.setProperty(`--crop-h`,String(a)),e.style.setProperty(`--img-w`,String(r.width))}else delete e.dataset.crop;delete e.dataset.actual,delete e.dataset.zoomable,o.textContent=``,e.showModal(),i.complete?u():i.addEventListener(`load`,u,{once:!0})};i.addEventListener(`click`,t=>{if(e.dataset.actual!==void 0){u();return}if(e.dataset.zoomable===void 0)return;let r=l().getBoundingClientRect(),i=(t.clientX-r.left)/r.width,a=(t.clientY-r.top)/r.height;e.style.setProperty(`--actual-w`,`${s()}px`),e.dataset.actual=``,o.textContent=`Click again to fit to screen · Esc to close`,n.scrollLeft=i*n.scrollWidth-n.clientWidth/2,n.scrollTop=a*n.scrollHeight-n.clientHeight/2}),e.querySelector(`.close`).addEventListener(`click`,()=>e.close()),n.addEventListener(`click`,t=>{t.target===n&&e.close()}),e.addEventListener(`close`,()=>{i.removeAttribute(`src`),i.alt=``,a=null,delete e.dataset.crop}),document.querySelectorAll(`.prose figure img:not([data-no-lightbox]), .hero img`).forEach(e=>{e.dataset.lightbox===void 0&&(e.dataset.lightbox=``,e.tabIndex=0,e.setAttribute(`role`,`button`),e.setAttribute(`aria-haspopup`,`dialog`),e.addEventListener(`click`,()=>d(e.src,e.alt)),e.addEventListener(`keydown`,t=>{(t.key===`Enter`||t.key===` `)&&(t.preventDefault(),d(e.src,e.alt))}))}),t=d}var t=null;document.addEventListener(`lightbox:open`,e=>{let n=e.detail;t?.(n.src,n.alt,n.crop?{crop:n.crop,width:n.width,height:n.height}:void 0)}),e(),document.addEventListener(`astro:page-load`,e);</script></main><footer class="footer" data-astro-cid-jo6i4kqk><div class="inner page" data-astro-cid-jo6i4kqk><div class="col" data-astro-cid-jo6i4kqk><p class="eyebrow" data-astro-cid-jo6i4kqk>Design Notes</p><p class="blurb" data-astro-cid-jo6i4kqk>Short case studies from the design team. If you want us on something, or want to write one of these up, come and find us.</p></div><nav class="col" aria-label="Footer" data-astro-cid-jo6i4kqk><p class="eyebrow" data-astro-cid-jo6i4kqk>Pages</p><ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="/prototypes/design-notes/index.html" data-astro-cid-jo6i4kqk>Work</a></li><li data-astro-cid-jo6i4kqk><a href="/prototypes/design-notes/about.html" data-astro-cid-jo6i4kqk>The team</a></li><li data-astro-cid-jo6i4kqk><a href="/prototypes/design-notes/styleguide.html" data-astro-cid-jo6i4kqk>Styleguide</a></li></ul></nav><div class="col" data-astro-cid-jo6i4kqk><p class="eyebrow" data-astro-cid-jo6i4kqk>Status</p><p class="stamp tnum" data-astro-cid-jo6i4kqk>2 case studies · 3 people</p><p class="disclaimer" data-astro-cid-jo6i4kqk>Case studies are written by the team. Some figures and images are still being gathered and will be added as they arrive.</p></div></div></footer><script type="module">var e=()=>{if(!window.matchMedia(`(prefers-reduced-motion: no-preference)`).matches)return;let e=document.querySelectorAll(`[data-reveal]`);if(!e.length)return;let t=new IntersectionObserver((e,t)=>{for(let n of e)n.isIntersecting&&(n.target.classList.add(`is-in`),t.unobserve(n.target))},{rootMargin:`0px 0px -8% 0px`,threshold:.05});e.forEach((e,n)=>{e.classList.add(`reveal`),e.style.setProperty(`--reveal-delay`,`${Math.min(n,6)*40}ms`),t.observe(e)})};e(),document.addEventListener(`astro:page-load`,e);</script></body></html>
